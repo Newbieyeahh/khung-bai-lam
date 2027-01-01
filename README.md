@@ -25,7 +25,17 @@ weather-app/
     ├── config.js       # Chứa API Key OpenWeatherMap & cấu hình Firebase
     ├── api.js          # Hàm gọi Weather API (có sẵn dữ liệu mẫu để test ngay)
     ├── storage.js      # Lưu tạm bằng localStorage (sau này thay bằng Firebase)
-    └── main.js         # Hàm tiện ích (đổi °C/°F, lấy icon)
+    ├── main.js         # Hàm tiện ích (đổi °C/°F, lấy icon)
+    └── pages/          # Logic JS riêng cho từng trang HTML
+        ├── index.js
+        ├── login.js
+        ├── register.js
+        ├── search.js
+        ├── forecast.js
+        ├── saved-cities.js
+        ├── compare.js
+        ├── alerts.js
+        └── profile.js
 ```
 
 ## Cách chạy thử ngay

@@ -36,18 +36,6 @@
   <script src="js/storage.js"></script>
   <script src="components/navbar.js"></script>
   <script src="components/footer.js"></script>
-  <script>
-    renderNavbar("login");
-    renderFooter();
-
-    document.getElementById("loginForm").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const email = document.getElementById("email").value.trim();
-      // Lưu tạm user vào localStorage (sau này thay bằng Firebase Auth)
-      const name = email.split("@")[0];
-      setCurrentUser({ name, email });
-      window.location.href = "index.html";
-    });
-  </script>
+  <script src="js/pages/login.js"></script>
 </body>
 </html>
